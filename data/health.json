@@ -1,9 +1,9 @@
 {
- "run_at": "2026-12-19T23:09:47.981628+00:00",
- "added": 42,
+ "run_at": "2026-12-20T01:53:11.340251+00:00",
+ "added": 10,
  "total": 1500,
- "ai_claims_rejected": 8,
- "ai_summaries": 19,
+ "ai_claims_rejected": 1,
+ "ai_summaries": 10,
  "ai_model": "gemini-3.5-flash-lite",
  "feeds": [
   {
@@ -34,8 +34,8 @@
    "source": "Prothom Alo (প্রথম আলো)",
    "url": "https://www.prothomalo.com/feed/",
    "ok": true,
-   "items": 7,
-   "newest": "2026-12-19T19:52:59+00:00",
+   "items": 5,
+   "newest": "2026-12-20T01:30:00+00:00",
    "error": null
   },
   {
