@@ -1,9 +1,9 @@
 {
- "run_at": "2026-12-21T14:59:30.069689+00:00",
- "added": 149,
+ "run_at": "2026-12-21T22:38:46.028183+00:00",
+ "added": 96,
  "total": 1500,
- "ai_claims_rejected": 0,
- "ai_summaries": 1,
+ "ai_claims_rejected": 2,
+ "ai_summaries": 4,
  "ai_model": "gemini-3.5-flash-lite",
  "feeds": [
   {
@@ -19,7 +19,7 @@
    "url": "https://www.thedailystar.net/news/bangladesh/rss.xml",
    "ok": true,
    "items": 10,
-   "newest": "2026-12-21T10:24:03+00:00",
+   "newest": "2026-12-21T18:00:00+00:00",
    "error": null
   },
   {
@@ -27,15 +27,15 @@
    "url": "https://www.thedailystar.net/business/rss.xml",
    "ok": true,
    "items": 10,
-   "newest": "2026-12-21T14:27:58+00:00",
+   "newest": "2026-12-21T18:00:00+00:00",
    "error": null
   },
   {
    "source": "Prothom Alo (প্রথম আলো)",
    "url": "https://www.prothomalo.com/feed/",
    "ok": true,
-   "items": 87,
-   "newest": "2026-12-21T14:33:38+00:00",
+   "items": 23,
+   "newest": "2026-12-21T22:08:13+00:00",
    "error": null
   },
   {
@@ -43,7 +43,7 @@
    "url": "https://www.tbsnews.net/bangladesh/rss.xml",
    "ok": true,
    "items": 20,
-   "newest": "2026-12-21T14:20:00+00:00",
+   "newest": "2026-12-21T20:50:00+00:00",
    "error": null
   },
   {
@@ -51,7 +51,7 @@
    "url": "https://www.tbsnews.net/economy/rss.xml",
    "ok": true,
    "items": 20,
-   "newest": "2026-12-21T14:50:00+00:00",
+   "newest": "2026-12-21T18:05:00+00:00",
    "error": null
   },
   {
@@ -59,7 +59,7 @@
    "url": "https://bonikbarta.com/sitemaps/sitemap-news-{date}.xml?path=00000000010000000001",
    "ok": true,
    "items": 30,
-   "newest": "2026-12-21T14:41:37+00:00",
+   "newest": "2026-12-21T20:59:21+00:00",
    "error": null
   }
  ]
