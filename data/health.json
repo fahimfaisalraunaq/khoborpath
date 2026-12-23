@@ -1,9 +1,9 @@
 {
- "run_at": "2026-12-22T19:23:01.634521+00:00",
- "added": 123,
+ "run_at": "2026-12-23T00:29:17.966833+00:00",
+ "added": 42,
  "total": 1500,
- "ai_claims_rejected": 1,
- "ai_summaries": 10,
+ "ai_claims_rejected": 2,
+ "ai_summaries": 5,
  "ai_model": "gemini-3.5-flash-lite",
  "feeds": [
   {
@@ -34,8 +34,8 @@
    "source": "Prothom Alo (প্রথম আলো)",
    "url": "https://www.prothomalo.com/feed/",
    "ok": true,
-   "items": 50,
-   "newest": "2026-12-22T18:53:52+00:00",
+   "items": 4,
+   "newest": "2026-12-22T21:53:49+00:00",
    "error": null
   },
   {
@@ -43,7 +43,7 @@
    "url": "https://www.tbsnews.net/bangladesh/rss.xml",
    "ok": true,
    "items": 20,
-   "newest": "2026-12-22T18:45:00+00:00",
+   "newest": "2026-12-22T19:25:00+00:00",
    "error": null
   },
   {
@@ -59,7 +59,7 @@
    "url": "https://bonikbarta.com/sitemaps/sitemap-news-{date}.xml?path=00000000010000000001",
    "ok": true,
    "items": 30,
-   "newest": "2026-12-22T18:57:08+00:00",
+   "newest": "2026-12-22T22:01:57+00:00",
    "error": null
   }
  ]
