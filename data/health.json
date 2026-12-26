@@ -1,9 +1,9 @@
 {
- "run_at": "2026-12-25T22:49:58.428665+00:00",
- "added": 60,
+ "run_at": "2026-12-26T03:01:10.130029+00:00",
+ "added": 18,
  "total": 1500,
- "ai_claims_rejected": 4,
- "ai_summaries": 18,
+ "ai_claims_rejected": 1,
+ "ai_summaries": 9,
  "ai_model": "gemini-3.5-flash-lite",
  "feeds": [
   {
@@ -34,8 +34,8 @@
    "source": "Prothom Alo (প্রথম আলো)",
    "url": "https://www.prothomalo.com/feed/",
    "ok": true,
-   "items": 11,
-   "newest": "2026-12-25T22:03:57+00:00",
+   "items": 16,
+   "newest": "2026-12-26T02:30:00+00:00",
    "error": null
   },
   {
@@ -43,7 +43,7 @@
    "url": "https://www.tbsnews.net/bangladesh/rss.xml",
    "ok": true,
    "items": 20,
-   "newest": "2026-12-25T20:35:00+00:00",
+   "newest": "2026-12-26T01:15:00+00:00",
    "error": null
   },
   {
@@ -51,7 +51,7 @@
    "url": "https://www.tbsnews.net/economy/rss.xml",
    "ok": true,
    "items": 20,
-   "newest": "2026-12-25T19:35:00+00:00",
+   "newest": "2026-12-26T01:15:00+00:00",
    "error": null
   },
   {
