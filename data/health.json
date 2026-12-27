@@ -1,9 +1,9 @@
 {
- "run_at": "2026-12-27T19:45:04.543354+00:00",
- "added": 77,
+ "run_at": "2026-12-27T23:48:20.868007+00:00",
+ "added": 62,
  "total": 1500,
- "ai_claims_rejected": 2,
- "ai_summaries": 18,
+ "ai_claims_rejected": 0,
+ "ai_summaries": 0,
  "ai_model": "gemini-3.5-flash-lite",
  "feeds": [
   {
@@ -34,8 +34,8 @@
    "source": "Prothom Alo (প্রথম আলো)",
    "url": "https://www.prothomalo.com/feed/",
    "ok": true,
-   "items": 40,
-   "newest": "2026-12-27T19:17:21+00:00",
+   "items": 12,
+   "newest": "2026-12-27T22:30:00+00:00",
    "error": null
   },
   {
@@ -59,7 +59,7 @@
    "url": "https://bonikbarta.com/sitemaps/sitemap-news-{date}.xml?path=00000000010000000001",
    "ok": true,
    "items": 30,
-   "newest": "2026-12-27T17:50:11+00:00",
+   "newest": "2026-12-27T21:29:06+00:00",
    "error": null
   }
  ]
